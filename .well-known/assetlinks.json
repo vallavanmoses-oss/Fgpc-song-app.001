@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.vallavanmoses_oss.twa",
+      "sha256_cert_fingerprints": [
+        "4A:1A:74:75:76:D9:AA:9E:D3:ED:7F:A4:56:BF:F9:45:16:8B:EA:B6:07:96:56:E4:15:BD:99:DF:27:69:7C:60"
+      ]
+    }
+  }
+]
